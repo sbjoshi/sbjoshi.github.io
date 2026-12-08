@@ -6,12 +6,12 @@
   "author": {
     "name": "Saurabh Joshi",
     "email": "sbjoshi@example.com",
-    "role": "Director of Engineering and Innovations",
-    "bio": "Solution Architect, Problem Solver, Applied Researcher, and Educator",
-    "about": "I operate at the intersection of computer science theory and production engineering. Rather than treating languages or tech stacks as identities, I treat them as tools: whether reasoning about distributed consensus, formal verification, or compiler optimizations, the core challenge is always correctness, invariants, and performance under stress. My approach combines the rigor of an applied researcher with the velocity and pragmatism of a startup builder—taking novel mathematical concepts from whiteboard design to mission-critical systems deployed across dozens of networks. Please see my full [professional CV](/assets/documents/sbjoshi_full_professional.pdf) and [academic CV](/assets/documents/sbjoshi_full_academic.pdf) for details.",
+    "role": "Technology Consultant",
+    "bio": "Systems Architect, Problem Solver, Applied Researcher, and Educator",
+    "about": "I am a technology consultant with a proven track record of taking ideas from concepts to products. I am a generalist, not confined to any tools or technologies. With a unique blend of academic research and production engineering experience, I am positioned to solve tough technological challenges. My approach combines the rigor of an applied researcher with the velocity and pragmatism of a startup builder—taking novel mathematical concepts from whiteboard design to mission-critical systems deployed across dozens of networks. Please see my full [professional CV](/assets/documents/sbjoshi_full_professional.pdf) and [academic CV](/assets/documents/sbjoshi_full_academic.pdf) for details.",
     "interests": [
-      "AI assisted Software Engineering",
-      "Security",
+      "AI-assisted Software Engineering",
+      "Cybersecurity",
       "Web3/Blockchain",
       "Formal Verification",
       "Static Program Analysis",
